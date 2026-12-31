@@ -9,6 +9,8 @@
 
 ![Home screen](images/tv-sunny.png)
 
+The sky answers the remote: it drifts with the highlight, left and right send a gust of wind, and rain splashes on the glass. The movement can be turned off.
+
 > This repository only holds the **releases**. It is an independent project, not made by or affiliated with Google or any TV maker.
 
 ## Download
@@ -29,7 +31,12 @@
 
 The Windows app looks here when it starts and offers a newer version at the top of its first page. The version information is signed with a key that is not on GitHub, and the download is checked with its SHA-256 before it replaces the program. (Version 0.12 and older, called TVBersih, needs one last download by hand.)
 
-The launcher looks here once a day (this can be turned off) and shows an **Update** button when there is a newer version. Nothing is installed without your yes. The file is checked with its SHA-256, and Android refuses an update that is not signed with the same key.
+The launcher looks here once a day (this can be turned off) and shows an **Update** button when there is a newer version. Nothing is installed without your yes. From 1.6.0 on the version information must be signed here too. The file is checked with its SHA-256, and Android refuses an update that is not signed with the same key.
+
+## Safety
+
+- The key that lets the PC control your TV is locked by Windows to your account on that PC.
+- ADB is not encrypted, so Homesky only connects inside the home network or through a private VPN, never over the open internet.
 
 ## Limits
 
