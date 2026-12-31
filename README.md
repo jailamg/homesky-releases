@@ -5,8 +5,6 @@
 - **Homesky for Windows** turns off ads, tracking and bloatware on the TV over the home network. Nothing is uninstalled; everything can be turned on again.
 - **Homesky on the TV** is a launcher without ads: favourite apps, Malaysian prayer times, a sky that follows the real weather, and HDMI and settings along the top.
 
-The Windows app was called TVBersih until version 0.11. The file keeps that name, so that older copies can still update.
-
 <img src="images/homesky.png" alt="Homesky" width="320">
 
 ![Home screen](images/tv-sunny.png)
@@ -15,13 +13,13 @@ The Windows app was called TVBersih until version 0.11. The file keeps that name
 
 ## Download
 
-1. Open **[Releases → Latest](../../releases/latest)** and download **`TVBersih.exe`** (Windows 10 or 11, 64-bit; nothing to install).
+1. Open **[Releases → Latest](../../releases/latest)** and download **`Homesky.exe`** (Windows 10 or 11, 64-bit; nothing to install).
 2. Windows may warn that the app is not code-signed. Choose **More info → Run anyway** only if you got the file from this page.
 3. On the TV: Settings → System → About, press OK on "Android TV OS build" seven times, then turn on **USB debugging** in Developer options.
 4. In Homesky press **Find TV**, and choose **Allow** on the TV. The **Home screen** tab puts the launcher on it.
 5. Turn debugging off again when you are done.
 
-`tvbersih-home.apk` is the launcher alone, which the TV fetches for updates. Install it with Homesky on the PC: that sets it as the home screen and can bring the original back.
+`homesky-tv.apk` is the launcher alone, which the TV fetches for updates. Install it with Homesky on the PC: that sets it as the home screen and can bring the original back. `TVBersih.exe` is the same program under its old name, only there so that version 0.12 and older can update.
 
 ## Themes and settings
 
