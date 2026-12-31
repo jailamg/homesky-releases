@@ -3,7 +3,7 @@
 **A cleaner Android TV / Google TV, and a calm home screen for it.** In English and Malay.
 
 - **TVBersih** (Windows) turns off ads, tracking and bloatware on the TV over the home network. Nothing is uninstalled; everything can be turned on again.
-- **TVBersih Home** (on the TV) is a launcher without ads: favourite apps, Malaysian prayer times, a sky that follows the real weather, and HDMI and settings along the top.
+- **Homesky** (on the TV) is a launcher without ads: favourite apps, Malaysian prayer times, a sky that follows the real weather, and HDMI and settings along the top.
 
 ![Home screen](images/tv-sunny.png)
 
@@ -14,7 +14,7 @@
 1. Open **[Releases → Latest](../../releases/latest)** and download **`TVBersih.exe`** (Windows 10 or 11, 64-bit; nothing to install).
 2. Windows may warn that the app is not code-signed. Choose **More info → Run anyway** only if you got the file from this page.
 3. On the TV: Settings → System → About, press OK on "Android TV OS build" seven times, then turn on **USB debugging** in Developer options.
-4. In TVBersih press **Find TV**, and choose **Allow** on the TV. The **Home screen** tab puts TVBersih Home on it.
+4. In TVBersih press **Find TV**, and choose **Allow** on the TV. The **Home screen** tab puts Homesky on it.
 5. Turn debugging off again when you are done.
 
 `tvbersih-home.apk` is the launcher alone, which the TV fetches for updates. Install it with TVBersih on the PC: that sets it as the home screen and can bring the original back.
