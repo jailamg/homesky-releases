@@ -25,6 +25,8 @@
 
 ## Updates
 
+TVBersih looks here when it starts and offers a newer version at the top of its first page. The version information is signed with a key that is not on GitHub, and the download is checked with its SHA-256 before it replaces the program. (0.7.0 needs one last download by hand.)
+
 The launcher looks here once a day (this can be turned off) and shows an **Update** button when there is a newer version. Nothing is installed without your yes. The file is checked with its SHA-256, and Android refuses an update that is not signed with the same key.
 
 ## Limits
