@@ -5,6 +5,8 @@
 - **TVBersih** (Windows) turns off ads, tracking and bloatware on the TV over the home network. Nothing is uninstalled; everything can be turned on again.
 - **Homesky** (on the TV) is a launcher without ads: favourite apps, Malaysian prayer times, a sky that follows the real weather, and HDMI and settings along the top.
 
+<img src="images/homesky.png" alt="Homesky" width="320">
+
 ![Home screen](images/tv-sunny.png)
 
 > This repository only holds the **releases**. It is an independent project, not made by or affiliated with Google or any TV maker.
